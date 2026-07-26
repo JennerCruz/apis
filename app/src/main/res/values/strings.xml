@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Android Termux Project</string>
+    <string name="device_admin_label">Admin de Dispositivo</string>
+    <string name="device_admin_description">Permite gestionar políticas del dispositivo.</string>
+</resources>
