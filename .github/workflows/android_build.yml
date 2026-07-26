@@ -1,4 +1,4 @@
-name: Android CI/CD
+CD: Android CI/CD
 
 on:
   push:
@@ -25,9 +25,9 @@ jobs:
       run: chmod +x gradlew
 
     - name: Build with Gradle
-      run: ./gradlew assembleDebug --no-daemon --parallel=false
+      run: ./gradlew assembleDebug --parallel=false
       env:
-        GRADLE_OPTS: "-Xmx512m -XX:MaxMetaspaceSize=256m"
+        GRADLE_OPTS: "-Xmx1024m -XX:MaxMetaspaceSize=512m"
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
