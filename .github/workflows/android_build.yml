@@ -1,4 +1,4 @@
-CD: Android CI/CD
+name: Android CI/CD
 
 on:
   push:
